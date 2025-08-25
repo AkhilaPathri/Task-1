@@ -1,0 +1,10 @@
+Good morning sir/madam,
+            I’m Pathri Akhila. I am currently pursuing my M.Sc. in Data Science from Osmania University, 
+and I completed my B.Sc. in Computer Science with a CGPA  from Telangana University.
+I have gained practical exposure through internships and projects in Data Science and Analytics. 
+At Plasmid Technologies, I worked on processing 120K+ datasets and building ML models with 92% accuracy.
+Later, at Dyizan Technologies, I conducted exploratory data analysis on 100K+ records and 
+created Power BI dashboards, improving reporting efficiency by 25%.
+Alongside internships, I developed projects like an AI-Powered Virtual Assistant using Python and Streamlit,
+a Digital Library Management System with AI chatbot integration, and customer analysis dashboards in Power BI.
+ These projects enhanced my problem-solving, automation, and data visualization skills.
